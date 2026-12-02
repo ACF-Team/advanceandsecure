@@ -42,7 +42,7 @@ end
 net.Receive("AAS.CostPanel", function()
 	local DupeCenter = net.ReadVector()
 	local CostBreakdown = net.ReadTable()
-	local Cost = net.ReadUInt(16)
+	local Cost = net.ReadUInt(12)
 
 	DupeCost.HighCenter = DupeCenter
 	DupeCost.CostBreakdown = CostBreakdown

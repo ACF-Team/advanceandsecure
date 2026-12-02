@@ -291,7 +291,7 @@ do	-- Hookery
 		local ExplicitFilter = {}
 		ExplicitFilter["proper_clipping"] = true
 		ExplicitFilter["improved_clipping"] = true
-	
+
 		AAS.Funcs.AddHook(DefaultMode, "CanTool", function(ply, trace, tool) -- tool,button also available, but not needed
 			if GetGlobalBool("EditMode", false) then return true end
 			if ExplicitFilter[tool] then return true end

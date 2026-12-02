@@ -34,59 +34,61 @@ end
 
 --	Rifles
 RegisterWeapon("weapon_acf_m4a1", "M4A1", "Rifle", 0, 3)
-RegisterWeapon("weapon_acf_ak47", "AK47", "Rifle", 0, 3.5)
-RegisterWeapon("weapon_acf_aug", "AUG", "Rifle", 6, 4)
-RegisterWeapon("weapon_acf_famas", "Famas", "Rifle", 6, 4)
-RegisterWeapon("weapon_acf_galil", "Galil", "Rifle", 8, 5)
-RegisterWeapon("weapon_acf_garand", "M1 Garand", "Rifle", 6, 5.5)
-RegisterWeapon("weapon_acf_kar98k", "Kar98k", "Rifle", 6, 5)
-RegisterWeapon("weapon_acf_m1carbine", "M1 Carbine", "Rifle", 5, 3)
+RegisterWeapon("weapon_acf_ak47", "AK47", "Rifle", 0, 3)
+RegisterWeapon("weapon_acf_aug", "AUG", "Rifle", 3, 3)
+RegisterWeapon("weapon_acf_famas", "Famas", "Rifle", 4, 4)
+RegisterWeapon("weapon_acf_galil", "Galil", "Rifle", 5, 5)
+RegisterWeapon("weapon_acf_garand", "M1 Garand", "Rifle", 4, 5.5)
+RegisterWeapon("weapon_acf_kar98k", "Kar98k", "Rifle", 4, 5)
+RegisterWeapon("weapon_acf_m1carbine", "M1 Carbine", "Rifle", 0, 3)
 RegisterWeapon("weapon_acf_mp40", "MP40", "Rifle", 0, 4)
-RegisterWeapon("weapon_acf_mp44", "MP44", "Rifle", 6, 4.5)
-RegisterWeapon("weapon_acf_sg552", "SG552", "Rifle", 8, 4.5)
+RegisterWeapon("weapon_acf_mp44", "MP44", "Rifle", 4, 4.5)
+RegisterWeapon("weapon_acf_sg552", "SG552", "Rifle", 6, 4.5)
 
 --	LMGs
-RegisterWeapon("weapon_acf_bar", "M1918 BAR", "LMG", 10, 7)
-RegisterWeapon("weapon_acf_m249", "M249 Para", "LMG", 12, 6)
-RegisterWeapon("weapon_acf_30cal", "M1919 Browning LMG", "LMG", 14, 9)
-RegisterWeapon("weapon_acf_mg42", "MG42", "LMG", 16, 9.5)
+RegisterWeapon("weapon_acf_bar", "M1918 BAR", "LMG", 8, 7)
+RegisterWeapon("weapon_acf_m249", "M249 Para", "LMG", 8, 6)
+RegisterWeapon("weapon_acf_30cal", "M1919 Browning LMG", "LMG", 10, 9)
+RegisterWeapon("weapon_acf_mg42", "MG42", "LMG", 10, 9.5)
 
 --	SMGs
-RegisterWeapon("weapon_acf_m1thompson", "M1 Thompson", "SMG", 4, 3)
-RegisterWeapon("weapon_acf_mp5", "MP5", "SMG", 4, 3)
-RegisterWeapon("weapon_acf_p90", "P90", "SMG", 6, 4.5)
-RegisterWeapon("weapon_acf_ump45", "UMP45", "SMG", 4, 3.5)
+RegisterWeapon("weapon_acf_m1thompson", "M1 Thompson", "SMG", 0, 2)
+RegisterWeapon("weapon_acf_mp5", "MP5", "SMG", 0, 2)
+RegisterWeapon("weapon_acf_p90", "P90", "SMG", 4, 3.5)
+RegisterWeapon("weapon_acf_ump45", "UMP45", "SMG", 2, 2.5)
 
 --	Pistols
-RegisterWeapon("weapon_acf_c96", "C96", "Pistol", 4, 2)
-RegisterWeapon("weapon_acf_deagle", "Desert Eagle", "Pistol", 8, 3.5)
+RegisterWeapon("weapon_acf_c96", "C96", "Pistol", 2, 2)
+RegisterWeapon("weapon_acf_deagle", "Desert Eagle", "Pistol", 4, 3.5)
 RegisterWeapon("weapon_acf_57", "Five-SeveN", "Pistol", 0, 1)
-RegisterWeapon("weapon_acf_glock", "Glock 18", "Pistol", 5, 1.5)
+RegisterWeapon("weapon_acf_glock", "Glock 18", "Pistol", 2, 1.5)
 RegisterWeapon("weapon_acf_colt", "M1911", "Pistol", 0, 1.5)
 RegisterWeapon("weapon_acf_p38", "P38", "Pistol", 0, 1)
 RegisterWeapon("weapon_acf_usp", "USP", "Pistol", 0, 1)
-RegisterWeapon("weapon_acf_357magnum", ".357 Magnum", "Pistol", 4, 2.5)
+RegisterWeapon("weapon_acf_357magnum", ".357 Magnum", "Pistol", 2, 2.5)
 
 --	Snipers
-RegisterWeapon("weapon_acf_g3sg1", "G3SG1", "Sniper", 12, 7)
-RegisterWeapon("weapon_acf_sg550", "SG550", "Sniper", 12, 6)
-RegisterWeapon("weapon_acf_scout", "Scout", "Sniper", 10, 5)
-RegisterWeapon("weapon_acf_amr", "Anti-Material Rifle", "Sniper", 35, 24)
-RegisterWeapon("weapon_acf_kar98kscoped", "Kar98k (Scoped)", "Sniper", 8, 6)
-RegisterWeapon("weapon_acf_lapua", "Lapua", "Sniper", 20, 8)
-RegisterWeapon("weapon_acf_springfield", "M1903 Springfield", "Sniper", 8, 6.5)
-RegisterWeapon("weapon_acf_crossbow", "Rebar Crossbow", "Sniper", 15, 7)
+RegisterWeapon("weapon_acf_g3sg1", "G3SG1", "Sniper", 8, 7)
+RegisterWeapon("weapon_acf_sg550", "SG550", "Sniper", 8, 6)
+RegisterWeapon("weapon_acf_scout", "Scout", "Sniper", 6, 5)
+RegisterWeapon("weapon_acf_amr", "Anti-Material Rifle", "Sniper", 20, 16)
+RegisterWeapon("weapon_acf_kar98kscoped", "Kar98k (Scoped)", "Sniper", 6, 6)
+RegisterWeapon("weapon_acf_lapua", "Lapua", "Sniper", 12, 8)
+RegisterWeapon("weapon_acf_springfield", "M1903 Springfield", "Sniper", 6, 6.5)
+RegisterWeapon("weapon_acf_crossbow", "Rebar Crossbow", "Sniper", 6, 5)
 
 DefineKit("toolkit", {"weapon_physgun", "gmod_tool"})
 DefineKit("medkit", {"weapon_medkit"})
 
-RegisterGadget("weapon_acf_bazooka", "M3 Bazooka", "Launcher", 30, 18)
-RegisterGadget("weapon_acf_panzerschreck", "Panzerschrek", "Launcher", 40, 28)
+RegisterGadget("weapon_acf_bazooka", "M3 Bazooka", "Launcher", 12, 10)
+RegisterGadget("weapon_acf_panzerschreck", "Panzerschrek", "Launcher", 16, 12)
+RegisterGadget("weapon_acf3r_smaw", "SMAW", "Launcher", 20, 12)
+RegisterGadget("weapon_acf_fim92", "FIM-92 Stinger", "Launcher", 8, 12)
 
-RegisterGadget("toolkit", "Toolkit", "Kit", 0, 10)
-RegisterGadget("medkit", "Medkit", "Kit", 0, 5)
+RegisterGadget("toolkit", "Toolkit", "Kit", 0, 8)
+RegisterGadget("medkit", "Medkit", "Kit", 0, 2)
 
-RegisterGadget("acf_torch", "ACF Torch", "Torch", 0, 5)
+RegisterGadget("acf_torch", "ACF Torch", "Torch", 0, 4)
 --RegisterGadget("acf_heavytorch", "ACF Heavy Torch", "Torch", 10, 15)
 
 -- name = {max = 7 (default, full magazines)
@@ -99,6 +101,8 @@ NewPlyManager.AmmoExceptions = {
 	weapon_acf_grenadelauncher = {max = 3},
 	weapon_acf_panzerschreck = {max = 1},
 	weapon_acf_bazooka = {max = 1},
+	weapon_acf3r_smaw = {max = 1},
+	weapon_acf_fim92 = {max = 1},
 
 	weapon_acf_amr = {max = 4},
 	weapon_acf_crossbow = {max = 9},
@@ -258,7 +262,7 @@ if SERVER then
 
 		Cost = math.ceil(Cost)
 		WU = math.Round(WU, 1)
-		Movespeed = math.Clamp(math.ceil(Movespeed - (WU * 2.5)), NewPlyManager.MinMoveSpeed, Movespeed)
+		Movespeed = math.Clamp(math.ceil(Movespeed - (WU * 2)), NewPlyManager.MinMoveSpeed, Movespeed)
 
 		return {cost = Cost, speed = Movespeed, armor = Armor, give = SWEPList, flags = {}}
 	end
@@ -337,7 +341,7 @@ if SERVER then
 
 		NewPlyManager.ChargeAmmo(self, true, true)
 
-		self:SetRunSpeed(math.ceil(LoadoutData.speed * 1.5))
+		self:SetRunSpeed(math.ceil(LoadoutData.speed * 1.75))
 		self:SetWalkSpeed(LoadoutData.speed)
 		self:SetSlowWalkSpeed(math.floor(LoadoutData.speed * 0.5))
 
@@ -643,7 +647,7 @@ else
 
 			InfoPanel.Cost = Cost
 			InfoPanel.WU = math.Round(WU, 1)
-			InfoPanel.Movespeed = math.Clamp(math.ceil(Movespeed - (WU * 2.5)), NewPlyManager.MinMoveSpeed, Movespeed)
+			InfoPanel.Movespeed = math.Clamp(math.ceil(Movespeed - (WU * 2)), NewPlyManager.MinMoveSpeed, Movespeed)
 		end
 		InfoPanel:CalcInfo()
 
